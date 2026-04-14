@@ -1,10 +1,11 @@
 .container{
+    height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin: 0;
 }
+
 .input-box{
     font-size: 100px;
 }
